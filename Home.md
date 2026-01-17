@@ -6,5 +6,4 @@ Because that is never enough TODO apps in the world
 Open `index.html` and update the goals as you wish
 # How can I contribute to the project
 You can contribute by forking the project and proposing Pull Requests. Check
-[Issues](https://github.com/mbak73/todo-list/issues)
-[github](https://github.com/mbak73/todo-list/issues) to see current areas that need help
+[Issues](https://github.com/mbak73/todo-list/issues) to see current areas that need help
